@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "MyDaFont";
+  src: url("../Fonts/JheriCurls.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.section h1 {
+    text-align: center;
+    font-family: "MyDaFont", sans-serif;
+    color: #f7e7d8;
+    padding: 5rem 5rem;
+    font-size: 12rem;
+}
