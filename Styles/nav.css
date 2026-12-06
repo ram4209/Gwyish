@@ -15,43 +15,52 @@ body {
     background-color: #b6b1d9;
 }
 
-/* Hamburger button anchored on the left */
-/* .top-bar {
-  position: fixed;
-  top: 0;
-  left: 0;
-  z-index: 30;
-  padding: 1.5rem;
-} */
 
+/* --- Inset Hamburger Button (Hidden on #home) --- */
 .hamburger-btn {
-    position: fixed;
-    top: 1.5rem;   /* Space from the top edge */
-    left: 1.5rem;  /* Space from the left edge */
-    z-index: 30;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 7px;          /* Increased from 5px */
-    width: 52px;        /* Increased from 44px */
-    height: 52px;       /* Increased from 44px */
-    padding: 12px;      /* Increased from 10px */
-    background: #f3a2bd;
-    border: 1px solid #f7e7d8;
-    border-radius: 50%;
-    cursor: pointer;
+  position: fixed;
+  top: 1.5rem;
+  left: 1.5rem;
+  z-index: 30;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 7px;
+  width: 56px;
+  height: 56px;
+  padding: 12px;
+  background: #ffffff;
+  border: 2px solid #f3a2bd;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  /* Hidden state while on the initial home screen */
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-10px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+}
+
+/* Revealed state after scrolling past #home */
+.hamburger-btn.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
 }
 
 .hamburger-line {
   display: block;
   width: 100%;
   height: 3px;
-  background-color: #f7e7d8;
-  border-radius: 2px;
+  background-color: #f3a2bd;
+  border-radius: 3px;
   transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
-/* Optional: animate hamburger lines into an "X" when open */
 .hamburger-btn[aria-expanded="true"] .hamburger-line:nth-child(1) {
   transform: translateY(10px) rotate(45deg);
 }
@@ -64,7 +73,7 @@ body {
   transform: translateY(-10px) rotate(-45deg);
 }
 
-/* Left-side drawer: hidden off-screen to the left by default */
+/* --- Left Slide-Out Drawer --- */
 .side-nav {
   position: fixed;
   top: 0;
@@ -72,9 +81,9 @@ body {
   bottom: 0;
   width: 260px;
   max-width: 80vw;
-  padding: 5.5rem 1.5rem 1.5rem;
-  background-color: #f7e7d8;
-  color: #ffffff;
+  padding: 6.25rem 1.5rem 1.5rem;
+  background-color: #b6b1d9;
+  border-right: 2px solid #ffffff;
   transform: translateX(-100%);
   transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
   will-change: transform;
@@ -89,32 +98,33 @@ body {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 0.75rem;
 }
 
 .nav-tabs a {
   display: block;
   padding: 0.75rem 1rem;
-  background-color: #f7e7d8;
-  color: #f3a2bd;
+  background-color: #f3a2bd;
+  border: 2px solid #ffffff;
+  border-radius: 100px;
+  color: #ffffff;
+  font-weight: 700;
   text-decoration: none;
-  border-radius: 6px;
-  transition: background-color 0.2s ease;
-  font-weight: bold;
+  transition: transform 0.2s ease, background-color 0.2s ease;
   text-align: center;
 }
 
 .nav-tabs a:hover,
 .nav-tabs a:focus-visible {
-  background-color: #f3a2bd;
-  color: #f7e7d8;
+  transform: translateX(4px);
+  background-color: #ffffff;
+  color: #f3a2bd;
 }
 
-/* Backdrop for closing when clicking outside on the right */
 .nav-backdrop {
   position: fixed;
   inset: 0;
-  background-color: #a199d596;
+  background-color: rgba(0, 0, 0, 0.35);
   opacity: 0;
   transition: opacity 0.3s ease;
   z-index: 15;
@@ -124,14 +134,7 @@ body {
   opacity: 1;
 }
 
-.page-content {
-  padding: 5rem 1.5rem 2rem;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .side-nav,
-  .nav-backdrop,
-  .hamburger-line {
-    transition: none;
-  }
+.content-section {
+  min-height: 100vh;
+  padding: 5rem 2rem;
 }
