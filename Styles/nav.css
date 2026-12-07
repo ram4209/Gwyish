@@ -12,7 +12,11 @@ body {
     font-family: system-ui, sans-serif;
     overflow-x: hidden;
     color: #333;
-    background-color: #b6b1d9;
+    background-color: #fef8ef; /* Replace with any hex/rgb color you want behind the grid */
+    background-image: url("../Images/grid.png"); /* Adjust path to match your folder */
+    background-repeat: repeat;
+    background-position: top left;
+    background-size: 1200px auto;
 }
 
 
@@ -30,8 +34,8 @@ body {
   width: 56px;
   height: 56px;
   padding: 12px;
-  background: #ffffff;
-  border: 2px solid #f3a2bd;
+  background: #ff1fa9;
+  border: 2px solid #fef8ef;
   border-radius: 50%;
   cursor: pointer;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
@@ -42,6 +46,11 @@ body {
   pointer-events: none;
   transform: translateY(-10px);
   transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+}
+
+.hamburger-btn:hover {
+  background: #a330a5;
+  border-color: #f3e0a5;
 }
 
 /* Revealed state after scrolling past #home */
@@ -56,7 +65,7 @@ body {
   display: block;
   width: 100%;
   height: 3px;
-  background-color: #f3a2bd;
+  background-color: #fef8ef;
   border-radius: 3px;
   transition: transform 0.25s ease, opacity 0.25s ease;
 }
@@ -82,8 +91,8 @@ body {
   width: 260px;
   max-width: 80vw;
   padding: 6.25rem 1.5rem 1.5rem;
-  background-color: #b6b1d9;
-  border-right: 2px solid #ffffff;
+  background-color: #fef8ef;
+  border-right: 2px solid #f3e0a5;
   transform: translateX(-100%);
   transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
   will-change: transform;
@@ -104,10 +113,10 @@ body {
 .nav-tabs a {
   display: block;
   padding: 0.75rem 1rem;
-  background-color: #f3a2bd;
-  border: 2px solid #ffffff;
+  background-color: #ff1fa9;
+  border: 2px solid #f3e0a5;
   border-radius: 100px;
-  color: #ffffff;
+  color: #fef8ef;
   font-weight: 700;
   text-decoration: none;
   transition: transform 0.2s ease, background-color 0.2s ease;
@@ -117,8 +126,8 @@ body {
 .nav-tabs a:hover,
 .nav-tabs a:focus-visible {
   transform: translateX(4px);
-  background-color: #ffffff;
-  color: #f3a2bd;
+  background-color: #a330a5;
+  color: #f3e0a5;
 }
 
 .nav-backdrop {

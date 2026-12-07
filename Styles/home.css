@@ -8,7 +8,6 @@
 /* --- Hero / Home Screen --- */
 .hero-section {
   min-height: 100vh;
-  background-color: #b6b1d9;
   display: flex; 
   align-items: center;
   justify-content: center;
@@ -16,8 +15,9 @@
   padding: 2rem;
 }
 
-.hero-logo {
-  color: #f7e7d8;
+.hero-logo img{
+  width: 100px;
+  height: 75px;
 }
 
 .hero-content {
@@ -30,9 +30,15 @@
 
 .hero-tagline {
   font-family: Arial, Helvetica, sans-serif;
-  color: #ffffff;
-  font-weight: 600;
+  color: #a330a5;
+  font-weight: 500;
   margin-top: 0.75rem;
+  font-size: 1.2rem;
+}
+
+.hero-tagline em {
+  color: #ff1fa9;
+  font-weight: 1000;
 }
 
 .hero-title {
@@ -41,8 +47,7 @@
   color: #ffffff;
   padding: 1.5rem 5rem 5rem 5rem;
   font-size: 14rem;
-  /* font-size: clamp(4rem, 12vw, 7.5rem); */
-  -webkit-text-stroke: 6px #f3a2bd;
+  -webkit-text-stroke: 10px #a330a5;
   paint-order: stroke fill;
   line-height: 1.05;
   margin: 0.25rem 0 1.25rem;
@@ -57,19 +62,18 @@
   gap: 1rem;
   width: 100%;
   padding: 0.75rem 1.5rem;
-  background-color: #f3a2bd;
-  border: 2px solid #ffffff;
+  background-color: #ff1fa9;
 }
 
 .hero-nav a {
   font-family: Arial, Helvetica, sans-serif;
-  color: #ffffff;
+  color: #fef8ef;
   text-decoration: none;
   font-weight: 700;
   letter-spacing: 0.04em;
+  font-size: x-large;
 }
 
 .hero-nav a:hover {
-  /* background-color: #ffffff; */
-  color: #f7e7d8;
+  color: #a330a5;
 }
