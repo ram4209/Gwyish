@@ -1,0 +1,160 @@
+.explore-section {
+    min-height: 100vh;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+.explore-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1000px;
+    width: 100%;
+}
+
+.explore-logo img {
+    width: 100px;
+    height: 75px;
+}
+
+.explore-tagline {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background-color: #fff;
+    border: solid 3px #ff1fa9;
+    border-radius: 25px;
+    padding: 1.5rem 1.5rem;
+}
+
+.explore-tagline h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ff1fa9;
+    font-size: 50px;
+}
+
+.explore-tagline p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #a330a5;
+    font-size: 18px;
+}
+
+.explore-options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1000px;
+    width: 100%;
+}
+
+.explore-options h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #a330a5;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.shop-button {
+    display: flex;
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 900px;
+    padding: 1.25rem 2rem;
+
+    background-color: #ff1fa9;
+    border: 5px solid #ffffff;
+    color: #ffffff;
+    text-decoration: none;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+    margin-bottom: 10px;
+}
+
+.shop-title {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fef8ef;
+    font-size: 50px;
+    font-weight: bold;
+    padding-right: 60%;
+}
+
+.shop-subtitle {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fef8ef;
+    font-size: 20px;
+}
+
+.shop-button img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    flex-shrink: 0; /* Prevents the icon from squishing on narrow screens */
+}
+
+.shop-button:hover,
+.shop-button:focus-visible {
+    transform: translateY(-2px);
+    background-color: #f3e0a5;
+    .shop-title,
+    .shop-subtitle {
+        color: #ff1fa9;
+    }
+}
+
+.shop-button:active {
+    transform: translateY(0);
+}
+
+.custom-button {
+    display: flex;
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 900px;
+    padding: 1.25rem 2rem;
+
+    background-color: #a330a5;
+    border: 5px solid #ffffff;
+    color: #ffffff;
+    text-decoration: none;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.custom-title {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fef8ef;
+    font-size: 50px;
+    font-weight: bold;
+    padding-right: 15%;
+}
+
+.custom-subtitle {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fef8ef;
+    font-size: 20px;
+}
+
+.custom-button img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    flex-shrink: 0; /* Prevents the icon from squishing on narrow screens */
+}
+
+.custom-button:hover,
+.custom-button:focus-visible {
+    transform: translateY(-2px);
+    background-color: #f3e0a5;
+    .custom-title,
+    .custom-subtitle {
+        color: #a330a5;
+    }
+}
+
+.custom-button:active {
+    transform: translateY(0);
+}

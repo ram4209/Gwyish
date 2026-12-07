@@ -1,0 +1,56 @@
+.wip {
+    min-height: 100vh;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    padding: 2rem;
+}
+
+.warning-message {
+    display: flex;
+    flex-direction: column;
+    max-width: 1000px;
+    width: 100%;
+}
+
+.warning-message img {
+    width: 200px;
+    height: 200px;
+}
+
+.warning-message h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #a330a5;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.warning-message p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ff1fa9;
+    font-size: 25px;
+}
+
+.back-button {
+    gap: 1.5rem;
+    width: 20%;
+    padding: 1rem 1rem;
+
+    background-color: #ff1fa9;
+    color: #fef8ef;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+    margin-top: 20px;
+}
+
+.back-button:hover {
+    transform: translateY(-2px);
+    background-color: #f3e0a5;
+    color: #ff1fa9;
+}
